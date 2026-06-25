@@ -1,0 +1,17 @@
+ # Computer Use Agent 依赖
+ # 多模态 LLM 客户端（OpenAI 兼容协议，可对接 mimo-v2.5）
+ openai>=1.12.0
+ # 屏幕截图（跨平台，性能优于 PIL 的 ImageGrab）
+ mss>=9.0.1
+ # 鼠标/键盘控制（外部执行器）
+ pyautogui>=0.9.54
+ # 图像处理与编码
+ Pillow>=10.0.0
+ # 剪贴板（中文输入走剪贴板更稳）
+ pyperclip>=1.8.2
+ # JSON 结构化输出辅助
+ jsonschema>=4.20.0
+ # 进度展示
+ rich>=13.7.0
+ # 配置管理
+ python-dotenv>=1.0.0
